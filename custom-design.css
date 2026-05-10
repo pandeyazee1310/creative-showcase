@@ -1,0 +1,141 @@
+:root {
+    --primary: #1183db;
+    --secondary: #fefefe;
+    --bg-gradient: linear-gradient(to bottom right, #007eda, #5fbbfe);
+    --input-bg: #f7fafd;
+    --input-border: #cce3f6;
+    --input-focus: #1183db33;
+    --button-hover: #0d6fb8;
+    --shadow: 0 2px 12px 0 rgba(17, 131, 219, 0.08);
+    --radius: 8px;
+    --font: 'Poppins', serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font);
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    color: #222;
+}
+
+.container {
+    background: var(--secondary);
+    max-width: 720px;
+    margin: 48px auto;
+    padding: 0 28px 28px 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+h1 {
+    color: var(--primary);
+    margin-bottom: 6pt;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+p {
+    margin-bottom: 24px;
+    color: #444;
+    font-size: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 4px;
+    color: #222;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    padding: 10px 12px;
+    border: 1.5px solid var(--input-border);
+    border-radius: var(--radius);
+    background: var(--input-bg);
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    resize: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px var(--input-focus);
+}
+
+select {
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background: var(--primary);
+    color: var(--secondary);
+    border: none;
+    border-radius: var(--radius);
+    padding: 12px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+    box-shadow: 0 1px 4px 0 rgba(17, 131, 219, 0.10);
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+    background: var(--button-hover);
+}
+
+button[type="reset"] {
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    border-radius: var(--radius);
+    padding: 12px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+button[type="reset"]:hover{
+    background: #e0e0e0;
+    box-shadow: 0 1px 4px 0 rgba(17, 131, 219, 0.10);
+}
+.form-footer{
+    margin-top: 16px;
+}
+.form-footer a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 500px) {
+    .container {
+        padding: 18px 6vw;
+        max-width: 98vw;
+    }
+
+    h1 {
+        font-size: 1.3rem;
+    }
+}

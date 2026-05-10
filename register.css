@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary-color: #1183db;
+    --secondary-color: #fefefe;
+    --background-gradient: linear-gradient(to bottom right, #007eda, #5fbbfe);
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f0f0f0;
+    color: var(--secondary-color);
+}
+.main-container {
+    display: flex;
+    height: 80vh;
+    width: 80vw;
+    margin: 15vh auto 0;
+    border: 1px solid var(--primary-color);
+    border-radius: 15px;
+}
+.login-header, .login-menu {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.login-header {
+    border-radius: 0 15px 15px 0;
+    background: var(--background-gradient);
+    text-align: center;
+}
+.login-header .line {
+    width: 60%;
+    height: 3px;
+    background: var(--secondary-color);
+    margin: 1px auto 10px;
+    border-radius: 5px;
+    position: relative;
+}
+.login-header .line::after {
+    content: '';
+    display: block;
+    width: 40%;
+    height: 3px;
+    background: rgba(255,255,255,0.3);
+    margin: 6px auto 0;
+    border-radius: 5px;
+}
+.login-header p {
+    color: var(--secondary-color);
+    font-size: 24px;
+    margin-top: 30px;
+    line-height: 1.5;
+    padding: 20px;
+}
+.login-menu {
+    color: var(--primary-color);
+}
+.login-menu form {
+    width: 90%;
+    font-size: 24px;
+}
+.login-menu label {
+    font-size: 18px;
+    padding: 10px 0;
+}
+.login-menu p {
+    color: var(--primary-color);
+    text-align: left;
+
+}
+.login-menu span {
+    color: #000000;
+   
+    font-size: 18px;
+   
+}
+.login-menu p a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+.login-menu p a:hover {
+    text-decoration: underline;
+}
+.login-menu input {
+    width: 100%;
+    height: 50px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid var(--primary-color);
+    padding-left: 10px;
+    font-size: 18px;
+    transition: background 0.2s;
+}
+.login-menu input:focus {
+    outline: 2px solid var(--primary-color);
+    background: #eaf6ff;
+}
+.login-menu input[type="submit"] {
+    background: var(--background-gradient);
+    color: var(--secondary-color);
+    cursor: pointer;
+    border: none;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+.login-menu input[type="submit"]:hover,
+.login-menu input[type="submit"]:focus {
+    background: linear-gradient(to bottom right, #005fa3, #1183db);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(17, 131, 219, 0.15);
+}
+.login-menu input[type="submit"]:active {
+    background: linear-gradient(to bottom right, #004c7a, #007eda);
+}
+.or-separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+}
+.or-separator span {
+    background: #fff;
+    padding: 0 15px;
+    color: #888;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 1;
+}
+.or-separator::before,
+.or-separator::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ccc;
+    margin: 0 10px;
+    height: 1px;
+    position: relative;
+    top: 0.5em;
+}
+.google-signup {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.google-btn {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ccc;
+    color: #444;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+    gap: 10px;
+}
+.google-btn:hover {
+    border-color: #4285f4;
+    box-shadow: 0 4px 8px rgba(66,133,244,0.08);
+}
+.google-logo {
+    width: 20px;
+    height: 20px;
+}
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column;
+        width: 95vw;
+        height: auto;
+        margin: 5vh auto;
+    }
+    .login-header,
+    .login-menu {
+        width: 100%;
+        border-radius: 15px 15px 0 0;
+        padding: 30px 0;
+    }
+    .login-menu {
+        border-radius: 0 0 15px 15px;
+    }
+}
+@media (max-width: 600px) {
+    .main-container {
+        width: 100vw;
+        border-radius: 0;
+        margin: 0;
+    }
+    .login-header,
+    .login-menu {
+        border-radius: 0;
+        padding: 20px 5px;
+    }
+    .login-header p {
+        font-size: 18px;
+        padding: 10px;
+    }
+    .login-menu form {
+        font-size: 18px;
+    }
+    .login-menu input {
+        height: 40px;
+        font-size: 16px;
+    }
+}
